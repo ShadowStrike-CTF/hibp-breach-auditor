@@ -3,7 +3,7 @@
 HaveIBeenPwned Breach Auditor
 Version: 1.0.0
 Purpose: Check email addresses and passwords against the HIBP breach database
-Author: ShadowStrike (Strategos)
+Author: ShadowStrike
 License: MIT
 """
 
